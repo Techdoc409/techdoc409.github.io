@@ -156,11 +156,11 @@ section{padding:72px 0;border-top:1px solid var(--line)}
 .panel li{margin:4px 0}
 
 /* gallery */
-.gal{display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 28px)/3);gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:30px;padding-bottom:10px;scrollbar-width:thin}
-.gal figure{margin:0;scroll-snap-align:start}
-.gal img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:16px;border:1px solid var(--line);background:#151517}
+.gal{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:30px;padding-bottom:10px;scrollbar-width:thin}
+.gal figure{margin:0;flex:none;scroll-snap-align:start}
+.gal img{height:360px;width:auto;max-width:none;border-radius:16px;border:1px solid var(--line);background:#151517}
 .gal figcaption{color:var(--mute);font-size:14px;margin-top:8px}
-@media(max-width:700px){.gal{grid-auto-columns:80%}}
+@media(max-width:700px){.gal img{height:260px}}
 
 /* reviews */
 .revs{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:30px}
@@ -314,13 +314,12 @@ footer a{color:var(--mute)}
   <div class="wrap">
     <div class="kick">Recent work</div>
     <h2>Straight from our bench</h2>
-    <p class="lead">Real repairs from real Williston customers. Swipe through this PS5 that came in with no picture and left with a brand new HDMI port.</p>
+    <p class="lead">Real repairs from real Williston customers. Swipe through this PS5 HDMI repair under the microscope, from torn pads to a brand new port tested all green.</p>
     <div class="gal">
-      <figure><img src="https://lh3.googleusercontent.com/d/1Q-zZd-6v6FOcQvSZZHge1qJl_LHjlOOs=w1080" alt="Before: a PS5 with a damaged HDMI port" loading="lazy" referrerpolicy="no-referrer" width="1080" height="1350"><figcaption>PS5 HDMI repair, step 1: the damaged port</figcaption></figure>
-      <figure><img src="https://lh3.googleusercontent.com/d/1UHY6wHpVpCxprJsPwh6Fjd5cyu3i_B90=w1080" alt="The fix: a brand new HDMI port soldered in" loading="lazy" referrerpolicy="no-referrer" width="1080" height="1350"><figcaption>Step 2: new port soldered in</figcaption></figure>
-      <figure><img src="https://lh3.googleusercontent.com/d/19Jgb8xX4WbjwCze5DXVIwxVWFGCZSuYw=w1080" alt="Tested: full HDMI signal, ready to game" loading="lazy" referrerpolicy="no-referrer" width="1080" height="1350"><figcaption>Step 3: tested with full signal</figcaption></figure>
-      <figure><img src="https://lh3.googleusercontent.com/d/1MouhurKOf16naTSqnGrK7h2aWTZ01Cdw=w1080" alt="Broken console? We fix it. HDMI ports, stick drift, overheating, no power and more" loading="lazy" referrerpolicy="no-referrer" width="1080" height="1350"><figcaption>What we fix</figcaption></figure>
-      <figure><img src="https://lh3.googleusercontent.com/d/17d_mpsVIp2dJpm71R1c0xBFE2Wkd83Nu=w1080" alt="5-star Google review from Kimberly C." loading="lazy" referrerpolicy="no-referrer" width="1080" height="1350"><figcaption>From our Google reviews</figcaption></figure>
+      <figure><img src="https://lh3.googleusercontent.com/d/1MAGdyxI59EASXRkMvEPRq-GTKrlb7pBU=w1400" alt="Before: damaged HDMI port pads under the microscope" loading="lazy" referrerpolicy="no-referrer" width="1270" height="760"><figcaption>Before: torn pads and old solder</figcaption></figure>
+      <figure><img src="https://lh3.googleusercontent.com/d/1jsdcvDXRN6PV6H5cxt7cJ1rdSHJHonKM=w1400" alt="Cleanup: pads cleaned and the broken trace prepped" loading="lazy" referrerpolicy="no-referrer" width="1270" height="860"><figcaption>Cleanup: pads cleaned, trace prepped</figcaption></figure>
+      <figure><img src="https://lh3.googleusercontent.com/d/1Bk591ozcY_g3Emp1vtm7qhD2NtwtyBsO=w1400" alt="After: new HDMI port soldered on every pin" loading="lazy" referrerpolicy="no-referrer" width="1225" height="710"><figcaption>After: every pin soldered clean</figcaption></figure>
+      <figure><img src="https://lh3.googleusercontent.com/d/1iVmxlGmwQ2OWYuKd7gIMC9tqh87EcNbz=w1400" alt="Tested: HDMI tester showing all green" loading="lazy" referrerpolicy="no-referrer" width="951" height="1400"><figcaption>Tested: all green, full signal</figcaption></figure>
     </div>
   </div>
 </section>
