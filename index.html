@@ -155,6 +155,13 @@ section{padding:72px 0;border-top:1px solid var(--line)}
 .panel ul{padding-left:20px;margin:10px 0 18px}
 .panel li{margin:4px 0}
 
+/* gallery */
+.gal{display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 28px)/3);gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:30px;padding-bottom:10px;scrollbar-width:thin}
+.gal figure{margin:0;scroll-snap-align:start}
+.gal img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:16px;border:1px solid var(--line);background:#151517}
+.gal figcaption{color:var(--mute);font-size:14px;margin-top:8px}
+@media(max-width:700px){.gal{grid-auto-columns:80%}}
+
 /* reviews */
 .revs{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:30px}
 @media(max-width:760px){.revs{grid-template-columns:1fr}}
@@ -202,6 +209,7 @@ footer a{color:var(--mute)}
     <nav class="nav" aria-label="Main">
       <a href="#services">Services</a>
       <a href="#how">How it works</a>
+      <a href="#work">Our work</a>
       <a href="#reviews">Reviews</a>
       <a href="#visit">Hours &amp; contact</a>
       <a class="btn red sm" href="https://techdocnd.com/techdoc/">Book a repair</a>
@@ -298,6 +306,21 @@ footer a{color:var(--mute)}
     <div class="cta" style="margin-top:24px">
       <a class="btn red" href="https://techdocnd.com/techdoc/">Book a repair</a>
       <a class="btn ghost" href="https://techdocnd.com/techdoc/track.html">Track my repair</a>
+    </div>
+  </div>
+</section>
+
+<section id="work">
+  <div class="wrap">
+    <div class="kick">Recent work</div>
+    <h2>Straight from our bench</h2>
+    <p class="lead">Real repairs from real Williston customers. Swipe through this PS5 that came in with no picture and left with a brand new HDMI port.</p>
+    <div class="gal">
+      <figure><img src="https://lh3.googleusercontent.com/d/1Q-zZd-6v6FOcQvSZZHge1qJl_LHjlOOs=w1080" alt="Before: a PS5 with a damaged HDMI port" loading="lazy" referrerpolicy="no-referrer" width="1080" height="1350"><figcaption>PS5 HDMI repair, step 1: the damaged port</figcaption></figure>
+      <figure><img src="https://lh3.googleusercontent.com/d/1UHY6wHpVpCxprJsPwh6Fjd5cyu3i_B90=w1080" alt="The fix: a brand new HDMI port soldered in" loading="lazy" referrerpolicy="no-referrer" width="1080" height="1350"><figcaption>Step 2: new port soldered in</figcaption></figure>
+      <figure><img src="https://lh3.googleusercontent.com/d/19Jgb8xX4WbjwCze5DXVIwxVWFGCZSuYw=w1080" alt="Tested: full HDMI signal, ready to game" loading="lazy" referrerpolicy="no-referrer" width="1080" height="1350"><figcaption>Step 3: tested with full signal</figcaption></figure>
+      <figure><img src="https://lh3.googleusercontent.com/d/1MouhurKOf16naTSqnGrK7h2aWTZ01Cdw=w1080" alt="Broken console? We fix it. HDMI ports, stick drift, overheating, no power and more" loading="lazy" referrerpolicy="no-referrer" width="1080" height="1350"><figcaption>What we fix</figcaption></figure>
+      <figure><img src="https://lh3.googleusercontent.com/d/17d_mpsVIp2dJpm71R1c0xBFE2Wkd83Nu=w1080" alt="5-star Google review from Kimberly C." loading="lazy" referrerpolicy="no-referrer" width="1080" height="1350"><figcaption>From our Google reviews</figcaption></figure>
     </div>
   </div>
 </section>
