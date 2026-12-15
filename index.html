@@ -156,11 +156,11 @@ section{padding:72px 0;border-top:1px solid var(--line)}
 .panel li{margin:4px 0}
 
 /* gallery */
-.gal{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:30px;padding-bottom:10px;scrollbar-width:thin}
-.gal figure{margin:0;flex:none;scroll-snap-align:start}
-.gal img{height:360px;width:auto;max-width:none;border-radius:16px;border:1px solid var(--line);background:#151517}
+.gal{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:30px}
+.gal figure{margin:0}
+.gal img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:contain;border-radius:16px;border:1px solid var(--line);background:#151517}
 .gal figcaption{color:var(--mute);font-size:14px;margin-top:8px}
-@media(max-width:700px){.gal img{height:auto;width:84vw;max-height:72vh;object-fit:contain}}
+@media(max-width:700px){.gal{grid-template-columns:1fr;gap:20px}.gal img{aspect-ratio:auto}}
 
 /* reviews */
 .revs{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:30px}
@@ -314,7 +314,7 @@ footer a{color:var(--mute)}
   <div class="wrap">
     <div class="kick">Recent work</div>
     <h2>Straight from our bench</h2>
-    <p class="lead">Real repairs from real Williston customers. Swipe through this PS5 HDMI repair under the microscope, from torn pads to a brand new port tested all green.</p>
+    <p class="lead">Real repairs from real Williston customers. Here’s a PS5 HDMI repair under the microscope, from torn pads to a brand new port tested all green.</p>
     <div class="gal">
       <figure><img src="https://lh3.googleusercontent.com/d/1MAGdyxI59EASXRkMvEPRq-GTKrlb7pBU=w1400" alt="Before: damaged HDMI port pads under the microscope" loading="lazy" referrerpolicy="no-referrer" width="1270" height="760"><figcaption>Before: torn pads and old solder</figcaption></figure>
       <figure><img src="https://lh3.googleusercontent.com/d/1jsdcvDXRN6PV6H5cxt7cJ1rdSHJHonKM=w1400" alt="Cleanup: pads cleaned and the broken trace prepped" loading="lazy" referrerpolicy="no-referrer" width="1270" height="860"><figcaption>Cleanup: pads cleaned, trace prepped</figcaption></figure>
