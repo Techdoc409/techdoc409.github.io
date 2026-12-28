@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.techdocnd.app",
+    "sha256_cert_fingerprints": ["5E:AE:2A:F6:60:C1:71:5D:5B:59:95:7B:7F:57:38:D6:32:13:EF:C1:A7:DA:8C:AE:14:30:97:87:FD:F9:22:5D"]
+  }
+}]
