@@ -1,0 +1,1 @@
+Serve the site as plain files so the .well-known folder (Android app link) is published.
