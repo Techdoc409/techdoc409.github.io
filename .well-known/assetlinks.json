@@ -3,6 +3,9 @@
   "target": {
     "namespace": "android_app",
     "package_name": "com.techdocnd.app",
-    "sha256_cert_fingerprints": ["5E:AE:2A:F6:60:C1:71:5D:5B:59:95:7B:7F:57:38:D6:32:13:EF:C1:A7:DA:8C:AE:14:30:97:87:FD:F9:22:5D"]
+    "sha256_cert_fingerprints": [
+      "1E:D1:87:4F:94:AC:8F:4B:E2:94:1D:8C:84:CD:DD:57:E1:4C:3F:06:9F:AF:65:29:7B:E4:D0:83:96:86:D0:5B",
+      "5E:AE:2A:F6:60:C1:71:5D:5B:59:95:7B:7F:57:38:D6:32:13:EF:C1:A7:DA:8C:AE:14:30:97:87:FD:F9:22:5D"
+    ]
   }
 }]
